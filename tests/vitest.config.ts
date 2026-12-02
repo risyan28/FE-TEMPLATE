@@ -8,7 +8,8 @@ export default defineConfig({
   test: {
     globals: true,
     environment: 'jsdom',
-    setupFiles: './vitest.setup.ts',
+    setupFiles: './tests/vitest.setup.ts',
+    include: ['tests/unit/**/*.test.{ts,tsx}'],
     css: true,
     coverage: {
       provider: 'v8',
@@ -24,7 +25,7 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './app'),
+      '@': path.resolve(__dirname, '../app'),
     },
   },
 })

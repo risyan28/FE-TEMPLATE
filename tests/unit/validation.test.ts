@@ -1,4 +1,3 @@
-// lib/__tests__/validation.test.ts
 import { describe, it, expect } from 'vitest'
 import {
   SequenceSchema,
@@ -6,7 +5,7 @@ import {
   CreateSequenceSchema,
   validate,
   safeParse,
-} from '../validation'
+} from '../../app/lib/validation'
 
 describe('Validation', () => {
   describe('SequenceSchema', () => {
@@ -69,6 +68,8 @@ describe('Validation', () => {
       const valid = {
         FTYPE_BATTERY: 'E',
         FMODEL_BATTERY: 'LI-688D',
+        ORDER_TYPE: 'ASSY',
+        QTY: 1,
       }
 
       expect(() => validate(CreateSequenceSchema, valid)).not.toThrow()
@@ -78,6 +79,8 @@ describe('Validation', () => {
       const invalid = {
         FTYPE_BATTERY: '', // Empty string
         FMODEL_BATTERY: 'LI-688D',
+        ORDER_TYPE: 'ASSY',
+        QTY: 1,
       }
 
       expect(() => validate(CreateSequenceSchema, invalid)).toThrow()

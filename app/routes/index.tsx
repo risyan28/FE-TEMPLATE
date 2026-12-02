@@ -1,5 +1,5 @@
-import { Navigate } from 'react-router-dom'
+import { replace } from 'react-router'
 
-export default function Index() {
-  return <Navigate to='/dashboard-user/manufacture' replace />
+export function loader() {
+  return replace('/dashboard-user/manufacture')
 }

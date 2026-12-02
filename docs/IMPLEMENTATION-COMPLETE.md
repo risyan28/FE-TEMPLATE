@@ -135,10 +135,10 @@
 ### Tests
 
 - `vitest.config.ts` - Vitest configuration
-- `vitest.setup.ts` - Test setup and mocks
+- `tests/vitest.setup.ts` - Test setup and mocks
 - `playwright.config.ts` - Playwright E2E configuration
-- `app/lib/__tests__/validation.test.ts` - Unit tests (16 tests)
-- `app/lib/__tests__/error-handler.test.ts` - Unit tests (7 tests)
+- `tests/unit/validation.test.ts` - Unit tests (9 tests)
+- `tests/unit/error-handler.test.ts` - Unit tests (7 tests)
 - `tests/e2e/login.spec.ts` - E2E tests
 - `tests/e2e/traceability.spec.ts` - E2E tests
 
@@ -183,8 +183,8 @@
 ### Unit Tests (Vitest)
 
 ```
-✓ app/lib/__tests__/error-handler.test.ts (7 tests) 7ms
-✓ app/lib/__tests__/validation.test.ts (9 tests) 8ms
+✓ tests/unit/error-handler.test.ts (7 tests) 7ms
+✓ tests/unit/validation.test.ts (9 tests) 8ms
 
 Test Files  2 passed (2)
 Tests       16 passed (16)

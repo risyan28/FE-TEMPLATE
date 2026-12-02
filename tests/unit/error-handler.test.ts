@@ -1,7 +1,6 @@
-// lib/__tests__/error-handler.test.ts
 import { describe, it, expect, vi } from 'vitest'
 import { AxiosError } from 'axios'
-import { handleError } from '../error-handler'
+import { handleError } from '../../app/lib/error-handler'
 
 // Mock dependencies
 vi.mock('sonner', () => ({
@@ -10,7 +9,7 @@ vi.mock('sonner', () => ({
   },
 }))
 
-vi.mock('../logger', () => ({
+vi.mock('../../app/lib/logger', () => ({
   default: {
     error: vi.fn(),
     api: {
@@ -19,7 +18,7 @@ vi.mock('../logger', () => ({
   },
 }))
 
-vi.mock('../sentry', () => ({
+vi.mock('../../app/lib/sentry', () => ({
   captureException: vi.fn(),
   addBreadcrumb: vi.fn(),
 }))
