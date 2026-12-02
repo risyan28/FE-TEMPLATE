@@ -2,7 +2,7 @@
 'use client' // Pastikan ini hanya berjalan di client
 
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom' // Ganti dari next/router ke react-router
+import { useNavigate } from 'react-router' // Ganti dari next/router ke react-router
 
 export function useLogin() {
   const [username, setUsername] = useState('')

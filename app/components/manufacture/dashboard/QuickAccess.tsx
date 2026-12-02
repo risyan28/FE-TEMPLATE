@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 import { motion } from 'framer-motion'
 import { useMenuItems } from '@/hooks/useMenuItems'
 import { LineSelectModal } from './LineSelectModal'

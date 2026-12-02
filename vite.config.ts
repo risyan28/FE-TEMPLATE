@@ -12,6 +12,7 @@ export default defineConfig({
     tsconfigPaths(),
     // ✅ PWA Plugin - generates service worker and manifest
     VitePWA({
+      outDir: 'build/client',
       registerType: 'autoUpdate', // Auto-update service worker
       injectRegister: 'auto', // Auto inject register script
       devOptions: {

@@ -1,6 +1,6 @@
 'use client'
 
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 import { motion } from 'framer-motion'
 import type { LineOverviewData } from '@/types/pim'
 

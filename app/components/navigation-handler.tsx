@@ -1,6 +1,6 @@
 'use client'
 
-import { useNavigate, useLocation } from 'react-router-dom'
+import { useNavigate, useLocation } from 'react-router'
 import { useEffect, useCallback } from 'react'
 
 interface NavigationHandlerProps {

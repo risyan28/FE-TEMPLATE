@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 import { Grid } from 'lucide-react'
 import type { BottomNavProps } from './types'
 import type { LineOverviewData } from '@/types/pim'

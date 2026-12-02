@@ -2,6 +2,8 @@
 
 Dokumentasi ini dibuat untuk membantu teknisi atau user melakukan **maintenance**, **troubleshooting**, dan **operasional** pada sistem **Frontend Runtime (React Router + SSR)** yang sudah dibundle dan berjalan tanpa internet.
 
+React Router 8 membutuhkan Node.js minimal 22.22.0 pada PC build dan server runtime. Periksa versi dengan `node --version` sebelum build atau deploy. Setelah upgrade dari React Router 7, buat full bundle dengan `npm run bundle:fe:full` agar dependency runtime ikut diperbarui.
+
 ---
 
 # 📦 1. Struktur Folder Runtime

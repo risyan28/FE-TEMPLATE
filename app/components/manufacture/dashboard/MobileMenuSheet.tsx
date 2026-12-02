@@ -1,6 +1,6 @@
 'use client'
 
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X } from 'lucide-react'
 import { useMenuItems } from '@/hooks/useMenuItems'
